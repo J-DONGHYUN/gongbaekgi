@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-25T03:28:36.978Z",
+  "fetchedAt": "2026-12-01T01:17:34.064Z",
   "source": "itunes",
   "artists": [
     {
@@ -3646,7 +3646,7 @@
       "id": 435966642,
       "name": "TAEYEON",
       "nameKo": "태연",
-      "hue": 34,
+      "hue": 24,
       "comebacks": [
         {
           "name": "I - The 1st Mini Album - EP",
@@ -3738,6 +3738,13 @@
           "tracks": 7,
           "url": "https://music.apple.com/kr/album/letter-to-myself-the-6th-mini-album-ep/1779015074?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/98/34/37983445-2448-9446-8556-569b296cea6a/cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Unspecial - The 4th Album",
+          "date": "2026-11-30",
+          "tracks": 13,
+          "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/300x300bb.jpg"
         }
       ]
     },
