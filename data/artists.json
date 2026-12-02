@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T09:20:43.240Z",
+  "fetchedAt": "2026-12-02T10:18:09.431Z",
   "source": "itunes",
   "artists": [
     {
@@ -2838,8 +2838,156 @@
       "id": 1235849306,
       "name": "NCT 127",
       "nameKo": "엔시티 127",
-      "hue": null,
-      "comebacks": []
+      "hue": 121,
+      "comebacks": [
+        {
+          "name": "NCT #127 – The 1st Mini Album",
+          "date": "2016-07-10",
+          "tracks": 8,
+          "url": "https://music.apple.com/kr/album/nct-127-the-1st-mini-album/1132508841?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/2b/f7/b0/2bf7b080-2731-5e19-8437-4c4ede4f6442/NCT127_4000x4000.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT#127 LIMITLESS - The 2nd Mini Album - EP",
+          "date": "2017-01-06",
+          "tracks": 7,
+          "url": "https://music.apple.com/kr/album/nct-127-limitless-the-2nd-mini-album-ep/1191383378?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/d6/a0/72d6a047-96f9-ab91-1fa9-f288b6261278/NCT_127_Limitless_Digital_Cover_Global.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 CHERRY BOMB – The 3rd Mini Album",
+          "date": "2017-06-14",
+          "tracks": 8,
+          "url": "https://music.apple.com/kr/album/nct-127-cherry-bomb-the-3rd-mini-album/1247335504?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/95/1c/89/951c8962-2d96-d06a-c39d-63a593613c8a/NCT-DIGITAL_COVER.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT 2018 EMPATHY",
+          "date": "2018-03-14",
+          "tracks": 15,
+          "url": "https://music.apple.com/kr/album/nct-2018-empathy/1358690306?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4b/3c/67/4b3c67ba-2721-19ce-424d-6742f420e800/NCT2018_EMPATHY_COVER_4000x4000px_1.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Chain - EP",
+          "date": "2018-05-16",
+          "tracks": 5,
+          "url": "https://music.apple.com/kr/album/chain-ep/1384915539?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/72/f9/0e72f96a-bfdf-b1a9-afd9-099a4733530d/NCT_127_Chain_JK_12_CDDVD_tsujo.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 Regular-Irregular - The 1st Album",
+          "date": "2018-10-12",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/nct-127-regular-irregular-the-1st-album/1438380104?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f0/33/10/f033106d-6453-96d9-6984-8e3a6dc6c9be/NCT_127_coverart.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 Regulate - The 1st Album Repackage",
+          "date": "2018-11-23",
+          "tracks": 14,
+          "url": "https://music.apple.com/kr/album/nct-127-regulate-the-1st-album-repackage/1443571952?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/df/c8/fddfc8b2-01ce-a3f6-3f00-bbc17037309d/NCT_127_Cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Awaken",
+          "date": "2019-04-17",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/awaken/1458857854?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/a6/a5/b9a6a51c-ae00-aaeb-880d-496c6dfa55ab/AVCK-79578.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 WE ARE SUPERHUMAN - The 4th Mini Album",
+          "date": "2019-05-24",
+          "tracks": 7,
+          "url": "https://music.apple.com/kr/album/nct-127-we-are-superhuman-the-4th-mini-album/1462902786?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/3e/8b/b93e8b57-49f4-2096-6968-24c4186d522f/NCT127_WE_ARE_SUPERHUMAN-.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 Neo Zone - The 2nd Album",
+          "date": "2020-03-06",
+          "tracks": 14,
+          "url": "https://music.apple.com/kr/album/nct-127-neo-zone-the-2nd-album/1499032221?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/82/4e/e5824edd-29b9-da44-e2ef-ec55ae0af269/NCT127_NEOZONE_Digital_Cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT #127 Neo Zone: The Final Round – The 2nd Album Repackage",
+          "date": "2020-05-19",
+          "tracks": 17,
+          "url": "https://music.apple.com/kr/album/nct-127-neo-zone-the-final-round-the-2nd-album-repackage/1513520332?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ca/2f/a5/ca2fa586-f08a-985a-2bfc-33aa7b9a07b7/NCT127_02RE_punch.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT RESONANCE Pt. 1 - The 2nd Album",
+          "date": "2020-10-12",
+          "tracks": 14,
+          "url": "https://music.apple.com/kr/album/nct-resonance-pt-1-the-2nd-album/1534864462?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/6e/65/c56e6560-19a8-51f3-347b-3b63068c53e6/NCT_RESONANCE_pt1_F.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "NCT RESONANCE Pt. 2 - The 2nd Album",
+          "date": "2020-11-23",
+          "tracks": 22,
+          "url": "https://music.apple.com/kr/album/nct-resonance-pt-2-the-2nd-album/1540895592?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/50/01/3650011e-fee5-64c7-8d58-6f407473d11b/digitalcover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "LOVEHOLIC - EP",
+          "date": "2021-02-17",
+          "tracks": 6,
+          "url": "https://music.apple.com/kr/album/loveholic-ep/1550559993?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b8/d5/31/b8d531c3-f454-b136-9776-f13cad7efc77/Digital_Cover_NCT_127_LOVEHOLICs.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Sticker - The 3rd Album",
+          "date": "2021-09-17",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/sticker-the-3rd-album/1582779212?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/0c/35/c70c35c4-75de-d483-cf96-d38d1c0b77de/cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Favorite - The 3rd Album Repackage",
+          "date": "2021-10-25",
+          "tracks": 15,
+          "url": "https://music.apple.com/kr/album/favorite-the-3rd-album-repackage/1588187374?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/5f/58/125f5839-f924-b8f2-aa98-c27ed8391a85/NCT_127_Favorite_Digital_Album_Cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "2 Baddies - The 4th Album",
+          "date": "2022-09-16",
+          "tracks": 13,
+          "url": "https://music.apple.com/kr/album/2-baddies-the-4th-album/1640414828?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6c/b2/45/6cb245f5-cda2-abeb-6884-dc01aede2316/888735941931.png/300x300bb.jpg"
+        },
+        {
+          "name": "Ay-Yo - The 4th Album Repackage",
+          "date": "2023-01-30",
+          "tracks": 16,
+          "url": "https://music.apple.com/kr/album/ay-yo-the-4th-album-repackage/1662799809?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e9/25/70/e925703f-e8d3-12f9-f2e2-42aacda485a0/888735942822.png/300x300bb.jpg"
+        },
+        {
+          "name": "Fact Check - The 5th Album",
+          "date": "2023-10-06",
+          "tracks": 10,
+          "url": "https://music.apple.com/kr/album/fact-check-the-5th-album/1707957064?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d5/5a/a8/d55aa88e-cfb4-1524-d93b-c990df87d147/888735945144.png/300x300bb.jpg"
+        },
+        {
+          "name": "WALK - The 6th Album",
+          "date": "2024-07-15",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/walk-the-6th-album/1750464853?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/b1/e3/4cb1e35d-5ce4-af40-7635-2a5e6a80c047/888735948176.png/300x300bb.jpg"
+        },
+        {
+          "name": "BLINGY - The 7th Album",
+          "date": "2026-08-24",
+          "tracks": 10,
+          "url": "https://music.apple.com/kr/album/blingy-the-7th-album/6798913850?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/d6/a8/a7d6a882-9d53-b9ed-6271-7869f805fbc5/888735956515.png/300x300bb.jpg"
+        }
+      ]
     },
     {
       "id": 1322012460,
