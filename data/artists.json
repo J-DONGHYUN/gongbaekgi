@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T01:48:55.837Z",
+  "fetchedAt": "2026-12-08T01:27:29.428Z",
   "source": "itunes",
   "artists": [
     {
@@ -959,7 +959,7 @@
       "id": 1600411676,
       "name": "NMIXX",
       "nameKo": "엔믹스",
-      "hue": 234,
+      "hue": null,
       "comebacks": [
         {
           "name": "AD MARE",
@@ -1037,6 +1037,13 @@
           "tracks": 6,
           "url": "https://music.apple.com/kr/album/strange-muse-ep/6813810255?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/65/fc/d965fc59-8a4c-60f8-aada-227e5d627be4/8809928956848.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Winter Special Album - EP",
+          "date": "2026-12-07",
+          "tracks": 6,
+          "url": "https://music.apple.com/kr/album/winter-special-album-ep/6839928088?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b2/0c/35b20c51-1c59-0e4f-478a-51462ede44de/8809928959818.jpg/300x300bb.jpg"
         }
       ]
     },
@@ -3795,8 +3802,30 @@
       "id": 1218803768,
       "name": "JEON SOMI",
       "nameKo": "전소미",
-      "hue": null,
-      "comebacks": []
+      "hue": 332,
+      "comebacks": [
+        {
+          "name": "XOXO",
+          "date": "2021-10-29",
+          "tracks": 8,
+          "url": "https://music.apple.com/kr/album/xoxo/1594307802?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/3d/66/6e3d6675-8c5b-d031-bb6e-9a228b793a83/XOXO_COVER.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "GAME PLAN - EP",
+          "date": "2023-08-07",
+          "tracks": 5,
+          "url": "https://music.apple.com/kr/album/game-plan-ep/1701043148?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/5a/b0/c25ab0ea-d78b-366e-e66e-be7b6e00a22c/dj.amuopuyj.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "Chaotic & Confused - EP",
+          "date": "2025-08-11",
+          "tracks": 5,
+          "url": "https://music.apple.com/kr/album/chaotic-confused-ep/1831153862?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/bd/bd/fbbdbd8a-5c46-0723-b76b-6fd52dfb99c0/8800331130016_cover.jpg/300x300bb.jpg"
+        }
+      ]
     }
   ]
 }
