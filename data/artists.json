@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T05:26:54.759Z",
+  "fetchedAt": "2026-12-21T20:52:59.708Z",
   "source": "itunes",
   "artists": [
     {
@@ -1664,6 +1664,13 @@
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9b/41/e4/9b41e4db-b45a-4df0-e41d-62afe5974926/asset.jpg/300x300bb.jpg"
         },
         {
+          "name": "GIRLS’ GENERATION",
+          "date": "2011-06-01",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/girls-generation/6850070988?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/b2/6f/04b26f07-eea2-ba00-4efc-b179d6d81160/Digital_Cover_Girls_Generation_GIRLS_GENERATION.jpg/300x300bb.jpg"
+        },
+        {
           "name": "The Boys - The 3rd Album",
           "date": "2011-10-19",
           "tracks": 13,
@@ -1676,6 +1683,13 @@
           "tracks": 8,
           "url": "https://music.apple.com/kr/album/the-boys-maxi-single/1679288329?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fa/bf/d4/fabfd443-19c5-acb9-bebe-24e938ccb4e4/cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "GIRLS’ GENERATION Ⅱ ～Girls & Peace～",
+          "date": "2012-11-28",
+          "tracks": 12,
+          "url": "https://music.apple.com/kr/album/girls-generation-girls-peace/6850071751?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/06/2a/34062abe-bc52-6c1e-aded-c6737cb8ccc8/Digital_Cover_GIRLS_GENERATION_II_Girls_Peace.jpg/300x300bb.jpg"
         },
         {
           "name": "The 4th Album 'I Got a Boy'",
