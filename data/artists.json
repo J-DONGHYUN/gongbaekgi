@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T20:52:59.708Z",
+  "fetchedAt": "2026-12-22T02:02:29.348Z",
   "source": "itunes",
   "artists": [
     {
@@ -332,7 +332,7 @@
       "id": 1451964345,
       "name": "ITZY",
       "nameKo": "있지",
-      "hue": 185,
+      "hue": 236,
       "comebacks": [
         {
           "name": "IT'z ICY - EP",
@@ -459,6 +459,13 @@
           "tracks": 8,
           "url": "https://music.apple.com/kr/album/motto/1893554643?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/70/66/eb70663d-679a-3120-843d-0b4046151dac/8809928957715.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "ALL IN - EP",
+          "date": "2026-12-22",
+          "tracks": 6,
+          "url": "https://music.apple.com/kr/album/all-in-ep/6848521433?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/73/e6/c773e6c3-04cb-2810-5ad6-5ceb4bb065f6/1200220613229.jpg/300x300bb.jpg"
         }
       ]
     },
