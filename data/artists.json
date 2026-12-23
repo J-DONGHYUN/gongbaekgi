@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:02:29.348Z",
+  "fetchedAt": "2026-12-23T00:17:53.475Z",
   "source": "itunes",
   "artists": [
     {
@@ -1271,7 +1271,7 @@
       "id": 1715981813,
       "name": "BABYMONSTER",
       "nameKo": "베이비몬스터",
-      "hue": 0,
+      "hue": 357,
       "comebacks": [
         {
           "name": "BABYMONS7ER - EP",
@@ -1300,6 +1300,13 @@
           "tracks": 5,
           "url": "https://music.apple.com/kr/album/%EC%B6%A4-choom-ep/1895588322?uo=4",
           "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/cb/8f/01cb8f4b-e6da-9898-6c66-c77fa5bc3c48/8809519881283_cover.jpg/300x300bb.jpg"
+        },
+        {
+          "name": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
+          "date": "2026-12-23",
+          "tracks": 23,
+          "url": "https://music.apple.com/kr/album/2026-27-babymonster-world-tour-choom-in-japan/6844440117?uo=4",
+          "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/300x300bb.jpg"
         }
       ]
     },
